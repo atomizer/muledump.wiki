@@ -1,20 +1,18 @@
-**Windows only!**
+**Note:** Windows only!
 
-FizzeBu wrote a great AutoIt script, which allows this magic to be real.
+# Enabling One-click login
 
-**How to enable:**
+* Install [AutoIt](http://www.autoitscript.com/site/autoit/downloads/)
+* Change `mulelogin` in `accounts.js` to `1`
+* Run `lib/mulelogin.au3` once
+* Refresh, click arrows next to reload buttons
+* ***Never share your `muledump:` links!***
 
-* install [AutoIt](http://www.autoitscript.com/site/autoit/downloads/)
-* change `mulelogin` in `accounts.js` to `1`
-* run `lib/mulelogin.au3` once
-* refresh, click arrows next to reload buttons
-* never share your `muledump:` links!
+## How to remove One-click login
 
-**How to remove:**
-
-If you are too sceptical/afraid to even try, just remove `mulelogin.au3`. No harm done.
+If it has not been run and installed, just delete `mulelogin.au3`. No harm done.
 
 If already installed:
 
-* change `mulelogin` to `0`
-* run `lib/mulelogin.au3`, select "uninstall".
+* Change `mulelogin` to `0`
+* Run `lib/mulelogin.au3`, select "uninstall"
