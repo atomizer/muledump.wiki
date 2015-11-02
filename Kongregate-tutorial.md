@@ -1,4 +1,4 @@
-1. Open your browser console while on the game's page on Kongregate
+1. Open your browser console while on [the game's page on Kongregate](http://www.kongregate.com/games/wild_shadow/realm-of-the-mad-god)
   * Chrome: <kbd>F12</kbd>
   * Firefox: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd>
 2. Paste this code in the command line and hit Enter:
