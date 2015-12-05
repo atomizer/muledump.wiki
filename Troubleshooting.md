@@ -9,3 +9,7 @@ There are four common pitfalls:
 # It doesn't work in my Internet Explorer!
 
 A modern browser is required for muledump to work. Use latest [Firefox](http://getfirefox.com), [Chrome](https://www.google.com/chrome), [Safari](http://www.apple.com/safari/), or [Opera](http://www.opera.com/).
+
+# My account is showing old data and does not update
+
+Make sure that you have the latest version of [`lib/realmapi.js`](https://github.com/atomizer/muledump/blob/master/lib/realmapi.js). Downloading a fresh copy of muledump will correct this issue.
