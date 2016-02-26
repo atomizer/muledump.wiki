@@ -4,8 +4,8 @@
 
 * Install [AutoIt](http://www.autoitscript.com/site/autoit/downloads/)
 * Change `mulelogin` in `accounts.js` to `1`
-* Run `lib/mulelogin.au3` once
-* Refresh, click arrows next to reload buttons
+* Run `lib/mulelogin.au3` using AutoIt and follow the given instructions
+* Refresh Muledump, click arrows next to reload buttons
 * ***Never share your `muledump:` links!***
 
 ## How to remove One-click login
