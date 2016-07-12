@@ -13,3 +13,7 @@ A modern browser is required for muledump to work. Use latest [Firefox](http://g
 # My account is showing old data and does not update
 
 Make sure that you have the latest version of [`lib/realmapi.js`](https://github.com/atomizer/muledump/blob/master/lib/realmapi.js). Downloading a fresh copy of muledump will correct this issue.
+
+# Running `mulelogin.au3` gives an "Unable to write registry" error when I am the system administrator
+
+Run AutoIt as administrator, then use that to open `mulelogin.au3`. After setup, one-click login will work properly.
