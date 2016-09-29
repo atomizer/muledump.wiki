@@ -17,3 +17,5 @@ Make sure that you have the latest version of [`lib/realmapi.js`](https://github
 # Running `mulelogin.au3` gives an "Unable to write registry" error when I am the system administrator
 
 Run AutoIt as administrator, then use that to open `mulelogin.au3`. After setup, one-click login will work properly.
+
+If that doesn't work, edit mulelogin.au3 and add the line "#RequireAdmin" (without parentheses)somewhere, then run the script. After running it, remove the line.
