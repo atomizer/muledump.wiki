@@ -17,7 +17,7 @@ If already installed:
 * Change `mulelogin` to `0`
 * Run `lib/mulelogin.au3`, select "uninstall"
 
-##If problems arise in the form of "admin privileges" 
+## If problems arise in the form of "admin privileges" 
 
 * If you are an admin to start with, find autoit3.exe 
 * Right click it, then run as admin.
